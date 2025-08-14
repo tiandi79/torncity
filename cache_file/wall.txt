@@ -1,0 +1,1 @@
+{"str": 693931801, "spd": 693931801, "def": 693931801, "dex": 693931801, "name": "kirired", "faction_name": "SMTH - November Chopin", "id": "2757887", "position": "", "hp": 6487, "temporary": "HEG", "melee": "Claymore Sword", "armor": "EOD", "fxlevel": 2, "last_fight_time": 1736229257}
